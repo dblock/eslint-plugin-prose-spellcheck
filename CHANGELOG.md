@@ -2,6 +2,7 @@
 
 ## 0.2.1 (Next)
 
+- [#14](https://github.com/dblock/eslint-plugin-prose-spellcheck/pull/14): Upgrade `eslint-plugin-markdown-preferences` to 0.44.0 and drop its `@eslint/markdown` override - [@dblock](https://github.com/dblock).
 - Your contribution here.
 
 ## 0.2.0 (2026/11/26)
