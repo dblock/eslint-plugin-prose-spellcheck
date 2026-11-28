@@ -51,7 +51,7 @@
     "c8": "12.0.0",
     "eslint": "10.14.0",
     "eslint-plugin-markdown-preferences": "0.44.0",
-    "eslint-plugin-markdown-preferences-paragraph": "0.1.0",
+    "eslint-plugin-markdown-preferences-paragraph": "0.3.0",
     "eslint-plugin-yml": "3.10.0",
     "npm-package-release": "0.2.0",
     "title-case": "4.3.2",
@@ -74,10 +74,5 @@
     "cspell"
   ],
   "license": "MIT",
-  "author": "Daniel (dB.) Doubrovkine",
-  "overrides": {
-    "eslint-plugin-markdown-preferences-paragraph": {
-      "@eslint/markdown": "$@eslint/markdown"
-    }
-  }
+  "author": "Daniel (dB.) Doubrovkine"
 }
