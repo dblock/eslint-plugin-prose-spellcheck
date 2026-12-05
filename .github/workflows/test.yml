@@ -17,7 +17,7 @@ jobs:
       matrix:
         entry:
           - { node: '22.18.0', eslint: '9.39.0', js: '9.39.0', markdown: '8.0.3', os: ubuntu-latest, command: 'npm test', coverage: false }
-          - { node: '26.13.1', eslint: '10.16.0', js: '10.0.1', markdown: '9.0.0', os: ubuntu-latest, command: 'npm run test:coverage', coverage: true }
+          - { node: '26.14.0', eslint: '10.16.0', js: '10.0.1', markdown: '9.0.0', os: ubuntu-latest, command: 'npm run test:coverage', coverage: true }
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
