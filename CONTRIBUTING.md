@@ -2,7 +2,7 @@
 
 ## Setup and Validation
 
-Use Node.js `^22.18.0 || >=24.0.0` and ESLint `^9.39.0 || ^10.0.0`; Node.js 26.13.1 and ESLint 10.16.0 are the current development baseline. Install the committed lockfile with `npm ci`. When selecting or updating dependencies and Actions, verify the latest stable releases while preserving supported-runtime compatibility.
+Use Node.js `^22.18.0 || >=24.0.0` and ESLint `^9.39.0 || ^10.0.0`; Node.js 26.14.0 and ESLint 10.16.0 are the current development baseline. Install the committed lockfile with `npm ci`. When selecting or updating dependencies and Actions, verify the latest stable releases while preserving supported-runtime compatibility.
 
 Use `.nvmrc` and npm 12.2.3 for full development and release validation. Development-only `npm-package-release` and its reusable workflow must stay pinned to the same version. For minimum-runtime testing on Node.js 22.18.0, install development dependencies and compatibility pairs with `--engine-strict=false`. This does not change runtime support: packed consumers explicitly enforce strict engines and peers, and all spelling/collection fixtures still run.
 
