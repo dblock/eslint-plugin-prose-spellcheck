@@ -66,7 +66,7 @@ for (const newline of ["\n", "\r\n"]) {
     assert.ok(next.includes(`- Your contribution here.${newline}`));
     assert.equal(JSON.parse(await project.remoteFile("master", "package.json")).version, nextVersion);
     const published = await readFile(project.publisher.archive(manifest.name, version));
-    assert.deepEqual(published, await readFile(join(project.artifacts, result.artifact.filename)));
+    assert.deepEqual(published, await readFile(join(project.artifacts, result.artifacts[0].filename)));
     assert.deepEqual(published, await readFile(project.host.archive(manifest.name, version)));
     assert.equal(await project.git("status", "--porcelain"), "");
   });
