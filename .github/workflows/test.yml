@@ -20,9 +20,9 @@ jobs:
           - { node: '26.14.0', eslint: '10.16.0', js: '10.0.1', markdown: '9.0.0', os: ubuntu-latest, command: 'npm run test:coverage', coverage: true }
     steps:
       - name: Checkout
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Node
-        uses: actions/setup-node@v7.2.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.entry.node }}
           cache: npm
@@ -34,6 +34,6 @@ jobs:
         run: ${{ matrix.entry.command }}
       - name: Report Coverage
         if: matrix.entry.coverage
-        uses: coverallsapp/github-action@v2.3.8
+        uses: coverallsapp/github-action@8d6379e14d29928660c4ba802d8e85393440b329 # v2.3.8
         with:
           file: coverage/lcov.info
